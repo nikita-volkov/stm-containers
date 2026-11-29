@@ -142,7 +142,7 @@ test-suite test
     foldl >=1.4 && <2,
     free >=4.6 && <6,
     list-t,
-    quickcheck-instances >=0.3.29.1 && <0.4,
+    quickcheck-instances >=0.3.29.1 && <0.5,
     rerebase >=1 && <2,
     stm-containers,
     tasty >=0.12 && <2,
