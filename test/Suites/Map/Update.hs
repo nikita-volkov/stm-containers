@@ -2,9 +2,9 @@ module Suites.Map.Update where
 
 import Control.Monad.Free
 import Control.Monad.Free.TH
+import Prelude hiding (delete, insert)
 import Test.QuickCheck.Instances ()
 import Test.Tasty.QuickCheck
-import Prelude hiding (delete, insert)
 
 data UpdateF k v c
   = Insert k v c

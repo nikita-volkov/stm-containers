@@ -1,8 +1,8 @@
+import Prelude
 import qualified Suites.Bimap
 import qualified Suites.Map
 import qualified Suites.Set
 import Test.Tasty
-import Prelude
 
 main :: IO ()
 main =

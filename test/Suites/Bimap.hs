@@ -2,10 +2,10 @@ module Suites.Bimap (tests) where
 
 import qualified Focus
 import qualified ListT
+import Prelude
 import StmContainers.Bimap
 import Test.Tasty
 import Test.Tasty.HUnit
-import Prelude
 
 tests :: [TestTree]
 tests =

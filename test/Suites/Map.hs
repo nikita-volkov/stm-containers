@@ -5,13 +5,13 @@ import Control.Monad.Free
 import qualified Data.HashMap.Strict as HashMap
 import qualified DeferredFolds.UnfoldlM as UnfoldlM
 import qualified Focus
+import Prelude hiding (choose)
 import qualified StmContainers.Map as StmMap
 import qualified Suites.Map.Update as Update
 import Test.QuickCheck.Instances ()
 import Test.Tasty
 import Test.Tasty.HUnit
 import Test.Tasty.QuickCheck
-import Prelude hiding (choose)
 
 interpretStmMapUpdate :: (Hashable k) => Update.Update k v -> STM (StmMap.Map k v)
 interpretStmMapUpdate update = do

@@ -10,13 +10,13 @@ import Data.Word (Word8)
 import qualified DeferredFolds.UnfoldlM as UnfoldlM
 import qualified Focus
 import qualified ListT
+import Prelude hiding (choose, null)
 import qualified StmContainers.Set as StmSet
 import System.IO.Unsafe (unsafePerformIO)
 import Test.QuickCheck.Instances ()
 import Test.Tasty
 import Test.Tasty.HUnit
 import Test.Tasty.QuickCheck
-import Prelude hiding (choose, null)
 
 -- helpers
 
